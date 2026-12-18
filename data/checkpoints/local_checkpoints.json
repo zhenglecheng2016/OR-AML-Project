@@ -1,0 +1,9 @@
+{
+  "US bank": "local_checkpoints/US bank_local.pth",
+  "Germany Bank": "local_checkpoints/Germany Bank_local.pth",
+  "France Bank": "local_checkpoints/France Bank_local.pth",
+  "Italy Bank": "local_checkpoints/Italy Bank_local.pth",
+  "Spain Bank": "local_checkpoints/Spain Bank_local.pth",
+  "China Bank": "local_checkpoints/China Bank_local.pth",
+  "Rest_countries": "local_checkpoints/Rest_countries_local.pth"
+}
