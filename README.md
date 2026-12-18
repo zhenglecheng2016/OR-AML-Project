@@ -27,6 +27,17 @@ The subset of 873,569 transactions among 73,220 accounts and the seven market gr
 Split of the edges: the main run trains on 20 percent of the edges of each market and tests on 80 percent.
 Random seed: 42 for the controlled study, the score and noise diagnostics, and the benchmark discovery and bootstrap runs.
 
+## Notice
+Due to the file size restriction in GitHub, we have to zip some large files. Please unzip the following files first:
+```bash
+unzip results.zip
+unzip data/HI-Small_accounts.csv.zip
+unzip data/new_transactions.csv.zip
+```
+
+
+
+
 ## How to reproduce the tables and figures
 
 Every table and figure of the paper and of the e-companion is listed with its page in the submitted PDFs. The last column is to be filled with the command and the output file.
