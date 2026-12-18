@@ -1,0 +1,13 @@
+{
+  "model": "ARC",
+  "lr": 3.12964801067075e-05,
+  "drop_rate": 0.2,
+  "h_feats": 512,
+  "topk": 10,
+  "num_hops": 3,
+  "weight_decay": 0.0002848035868435802,
+  "in_feats": 64,
+  "attn": 2,
+  "num_layers": 4,
+  "activation": "ELU"
+}
