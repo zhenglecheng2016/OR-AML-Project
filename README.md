@@ -9,7 +9,6 @@ The journal recommends this layout (https://orjournal.github.io/InstructionsForA
 
 - `src/` source code: the federated detector, the cross-market PPR operator, the baselines, the intervention layer
 - `data/` the scripts that build the subset and the seven market graphs from the public benchmark, and the split of the edges
-- `scripts/` one script per table or figure, or per group of them, as listed below
 - `results/` the raw outputs behind the tables and figures, and the logs of the reported runs
 - `docs/` anything further
 - `README`, `LICENSE` (the journal asks for one; it suggests MIT for software)
